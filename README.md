@@ -12,12 +12,12 @@
 
 [![](https://github.com/ChanceYu/front-end-rss/actions/workflows/server.yml/badge.svg)](https://github.com/ChanceYu/front-end-rss/actions/workflows/server.yml)
 
-:alarm_clock: 更新时间: 2026-12-11 09:15:43，:rocket: 更新条数: +2， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-16 10:02:03，:rocket: 更新条数: +2， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
-- [Node-Weekly](#node-weekly)![](/assets/dot.png)   
-- [JavaScript-Weekly](#javascript-weekly)  
+- [Node-Weekly](#node-weekly)  
+- [JavaScript-Weekly](#javascript-weekly)![](/assets/dot.png)   
 - [前端早读课](#前端早读课)  
 - [前端大全](#前端大全)  
 - [前端之巅](#前端之巅)  
@@ -31,8 +31,8 @@
 - [前端从进阶到入院](#前端从进阶到入院)  
 - [前端侦探](#前端侦探)  
 - [淘系前端团队](#淘系前端团队)  
-- [张鑫旭-鑫空间-鑫生活](#张鑫旭-鑫空间-鑫生活)  
-- [阮一峰的网络日志](#阮一峰的网络日志)![](/assets/dot.png)   
+- [张鑫旭-鑫空间-鑫生活](#张鑫旭-鑫空间-鑫生活)![](/assets/dot.png)   
+- [阮一峰的网络日志](#阮一峰的网络日志)  
 - [前端里](#前端里)  
 - [凹凸实验室](#凹凸实验室)  
 - [风痕·術&amp;思](#风痕·術&amp;思)  
@@ -45,7 +45,7 @@
 </summary>
 
 
-- [2026-12-10-A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651) ![](/assets/new.png)  
+- [2026-12-10-A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)  
 - [2026-12-03-Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)  
 - [2026-11-26-node:sqlite-marked-stable](https://nodeweekly.com/issues/649)  
 - [2026-11-19-Time-travel-debugging-for-Node](https://nodeweekly.com/issues/648)  
@@ -76,6 +76,7 @@
 </summary>
 
 
+- [2026-12-15-Vite-finally-beats-webpack-in-the-State-of-JS](https://javascriptweekly.com/issues/815) ![](/assets/new.png)  
 - [2026-12-08-Why-ESLint-isn't-being-rewritten-in-Rust](https://javascriptweekly.com/issues/814)  
 - [2026-12-01-A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813)  
 - [2026-11-24-Bundler-free-npm-imports-in-the-browser](https://javascriptweekly.com/issues/812)  
@@ -95,7 +96,6 @@
 - [2026-08-11-Shipping-less-JavaScript-with-Baseline](https://javascriptweekly.com/issues/798)  
 - [2026-08-04-Reimplementing-htmx-from-scratch](https://javascriptweekly.com/issues/797)  
 - [2026-07-28-Anders-Hejlsberg-demos-TypeScript-7's-10x-speedup](https://javascriptweekly.com/issues/796)  
-- [2026-07-21-The-coding-challenge-you-don't-want-to-pass](https://javascriptweekly.com/issues/795)  
 - [......【查看更多】......](/details/JavaScript-Weekly.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -510,6 +510,7 @@
 </summary>
 
 
+- [2026-12-15-查漏补缺，今日学习CacheStorage和navigator.storage](https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/) ![](/assets/new.png)  
 - [2026-12-08-Loading-Lazy懒加载终于可以用在音视频上啦](https://www.zhangxinxu.com/wordpress/2026/12/loading-lazy-video-audio/)  
 - [2026-11-27-第一次使用AI-+-Figma-MCP开发网页小结](https://www.zhangxinxu.com/wordpress/2026/11/ai-figma-mcp/)  
 - [2026-11-20-继textarea之后，iframe也自适应大小啦！](https://www.zhangxinxu.com/wordpress/2026/11/ifmame-sizing-content/)  
@@ -529,7 +530,6 @@
 - [2026-08-21-卧靠，这是好东西，CSS-text-fit属性简介](https://www.zhangxinxu.com/wordpress/2026/08/css-text-fit/)  
 - [2026-08-14-还在reduce求和吗？该使用Math.sumPrecise方法啦](https://www.zhangxinxu.com/wordpress/2026/08/js-math-sumprecise/)  
 - [2026-08-06-background-clip升级，支持边框或文字应用背景](https://www.zhangxinxu.com/wordpress/2026/08/background-clip-border-area-text/)  
-- [2026-08-03-来了来了，Flex/Grid布局的间隙装饰线它来了](https://www.zhangxinxu.com/wordpress/2026/08/css-flex-grid-column-row-rule/)  
 - [......【查看更多】......](/details/张鑫旭-鑫空间-鑫生活.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -541,7 +541,7 @@
 </summary>
 
 
-- [2026-12-11-科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) ![](/assets/new.png)  
+- [2026-12-11-科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)  
 - [2026-12-04-科技爱好者周刊（第-422-期）：Anthropic-员工如何看待-AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)  
 - [2026-11-27-科技爱好者周刊（第-421-期）：AI-的疯狂造富](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html)  
 - [2026-11-20-科技爱好者周刊（第-420-期）：最分心的一年](http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html)  
