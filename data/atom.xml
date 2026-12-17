@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-16T02:02:03.609Z</updated>
+    <updated>2026-12-17T12:38:44.506Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[What happened to Node in 2026]]></title>
+        <id>https://nodeweekly.com/issues/652</id>
+        <link href="https://nodeweekly.com/issues/652"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <published>2026-12-17T00:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[查漏补缺，今日学习CacheStorage和navigator.storage]]></title>
         <id>https://www.zhangxinxu.com/wordpress/2026/12/cachestorage-navigator-storage/</id>
@@ -356,12 +363,5 @@
         <link href="https://nodeweekly.com/issues/635"/>
         <updated>2026-07-30T00:00:00.000Z</updated>
         <published>2026-07-30T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Screen.isExtended、getScreenDetails与多显示器开发]]></title>
-        <id>https://www.zhangxinxu.com/wordpress/2026/07/windows-getscreendetails-isextended/</id>
-        <link href="https://www.zhangxinxu.com/wordpress/2026/07/windows-getscreendetails-isextended/"/>
-        <updated>2026-07-29T00:00:00.000Z</updated>
-        <published>2026-07-29T00:00:00.000Z</published>
     </entry>
 </feed>

@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-16 10:02:03。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-17 20:38:44。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -182,6 +182,7 @@
 
 
 
+- [【Node-Weekly】What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652)
 - [【Node-Weekly】A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)
 - [【Node-Weekly】Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)
 - [【Node-Weekly】node:sqlite-marked-stable](https://nodeweekly.com/issues/649)
@@ -201,7 +202,6 @@
 - [【Node-Weekly】Node.js-26.4-lands-package-maps](https://nodeweekly.com/issues/630)
 - [【Node-Weekly】Extending-Node-instead-of-replacing-it](https://nodeweekly.com/issues/629)
 - [【Node-Weekly】Deno-hits-76%-Node.js-compatibility](https://nodeweekly.com/issues/626)
-- [【Node-Weekly】Should-we-rewrite-Node.js-in-Rust?](https://nodeweekly.com/issues/625)
 - [......【查看更多】......](/details/tags/nodejs.md)
 
 <div align="right"><a href="#文章分类">⬆ &nbsp;返回顶部</a></div>
