@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-18T04:37:18.433Z</updated>
+    <updated>2026-12-21T14:37:17.223Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[Observer家族新成员之CPU压力监测PressureObserver]]></title>
+        <id>https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/</id>
+        <link href="https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <published>2026-12-21T00:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[What happened to Node in 2026]]></title>
         <id>https://nodeweekly.com/issues/652</id>
@@ -356,12 +363,5 @@
         <link href="https://www.zhangxinxu.com/wordpress/2026/08/css-flex-grid-column-row-rule/"/>
         <updated>2026-08-03T00:00:00.000Z</updated>
         <published>2026-08-03T00:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[npm to scan packages for malware at publish time]]></title>
-        <id>https://nodeweekly.com/issues/635</id>
-        <link href="https://nodeweekly.com/issues/635"/>
-        <updated>2026-07-30T00:00:00.000Z</updated>
-        <published>2026-07-30T00:00:00.000Z</published>
     </entry>
 </feed>
