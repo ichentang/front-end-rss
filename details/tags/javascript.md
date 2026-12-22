@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-21 22:37:17。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-22 21:51:06。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## JavaScript
 
@@ -16,6 +16,7 @@
 - [2023-02-02-SQL-in-your-JavaScript](https://nodeweekly.com/issues/472) 
 - [2022-08-11-Native-modules-become-'built-ins'](https://nodeweekly.com/issues/450) 
 - [2022-02-03-That's-so-fetch](https://nodeweekly.com/issues/423) 
+- [2026-12-22-Bun-1.5-compiles-JavaScript-to-machine-code](https://javascriptweekly.com/issues/816) 
 - [2026-12-01-A-month-with-JavaScript-off-by-default](https://javascriptweekly.com/issues/813) 
 - [2026-11-03-What-Claude-spends-building-with-12-JavaScript-stacks](https://javascriptweekly.com/issues/809) 
 - [2026-10-27-Rebuilding-the-original-GTA-engine-in-JavaScript](https://javascriptweekly.com/issues/808) 
