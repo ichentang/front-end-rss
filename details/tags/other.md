@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-22 21:51:06。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-25 13:43:18。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 其它
 
@@ -3511,6 +3511,7 @@
 - [2019-02-25-link-rel=alternate网站换肤功能最佳实现](https://www.zhangxinxu.com/wordpress/2019/02/link-rel-alternate-website-skin/) 
 - [2018-10-24-数学标记语言MathML简介、工具及兼容](https://www.zhangxinxu.com/wordpress/2018/10/mathml-%e5%85%bc%e5%ae%b9-%e5%b7%a5%e5%85%b7/) 
 - [2018-08-06-看，for..in和for..of在那里吵架！](https://www.zhangxinxu.com/wordpress/2018/08/for-in-es6-for-of/) 
+- [2026-12-25-科技爱好者周刊（第-425-期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html) 
 - [2026-12-18-科技爱好者周刊（第-424-期）：Awesome-仓库不再-awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) 
 - [2026-12-11-科技爱好者周刊（第-423-期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html) 
 - [2026-12-04-科技爱好者周刊（第-422-期）：Anthropic-员工如何看待-AI](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html) 
