@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-25T13:19:35.927Z</updated>
+    <updated>2027-01-01T09:28:46.518Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -13,7 +13,7 @@
     <link rel="self" href="https://fed.chanceyu.com/atom.xml"/>
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
-    <rights>All rights reserved 2026 by ChaneYu</rights>
+    <rights>All rights reserved 2027 by ChaneYu</rights>
     <entry>
         <title type="html"><![CDATA[Bun 1.5 compiles JavaScript to machine code]]></title>
         <id>https://javascriptweekly.com/issues/816</id>
